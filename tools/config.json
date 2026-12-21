@@ -1,0 +1,33 @@
+{
+ "n": 3322,
+ "name": "Percentages Visual Builder",
+ "function": "builds percentages visually: perimeter, area, copies and diagonal at any scale",
+ "palette": "#fb7185",
+ "layout": "split",
+ "port": 33220,
+ "defaults": [
+  50.0,
+  4.0,
+  100.0,
+  15.0
+ ],
+ "result": [
+  200.0,
+  2500.0,
+  11500.0,
+  70.71
+ ],
+ "inputs": [
+  "Side / radius",
+  "Copies to build",
+  "Scale (%)",
+  "Margin (%)"
+ ],
+ "outputs": [
+  "Perimeter (one)",
+  "Area (one)",
+  "Total area with margin",
+  "Diagonal"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"38\" cy=\"38\" r=\"16\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"9\"/><circle cx=\"82\" cy=\"82\" r=\"16\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"9\"/><path d=\"M88 22 L32 98\" stroke=\"#fb7185\" stroke-width=\"9\" stroke-linecap=\"round\"/></svg>"
+}
